@@ -1,4 +1,4 @@
 ## 使用帮助
 ### GitHub
-* [PR](GitHub/PR)
+* [PR](wiki/GitHub/PR)
 + 
