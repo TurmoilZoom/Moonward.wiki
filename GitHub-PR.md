@@ -102,7 +102,7 @@ GitHub 在 Pull Request（PR）设置中提供了三种主要的合并方式：*
         - 要求提交有签名、历史必须是线性的等
 
 ### 自动删除源分支（Automatically delete head branches）
-- **作用**：PR 合并成功后，自动删除源分支（feature branch）。
+- **作用**：PR 合并成功后，自动删除源分支（feature branch）。大部分 PR 都是在同一个仓库里建分支，开启这个选项后，PR 合并成功就能自动清理掉 feature 分支，仓库会保持很干净。
 - **优点**：保持仓库整洁，减少无效分支堆积。
 - **注意**：删除后仍可恢复（GitHub 保留 30 天）。
 
