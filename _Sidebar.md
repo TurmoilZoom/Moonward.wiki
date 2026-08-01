@@ -2,4 +2,5 @@
 + [怎么逆向api](API-REVERSE)
 + [怎么灵活使用启动参数](HOWTO-LAUNCH)
 + [怎么使用自动签到](AUTO-CHECKIN)
++ [怎么发布新版本](HOWTO-RELEASE)
 
