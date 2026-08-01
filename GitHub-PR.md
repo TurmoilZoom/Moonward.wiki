@@ -1,3 +1,6 @@
+
+<img width="auto" height="auto" alt="diagram" src="https://github.com/user-attachments/assets/20da7826-28d4-431b-b12d-c63cdb681a7e" />
+
 # GitHub Pull Request 合并策略区别说明
 
 GitHub 在 Pull Request（PR）设置中提供了三种主要的合并方式：**合并提交（Merge Commit）**、**压缩合并（Squash Merge）** 和 **变基合并（Rebase Merge）**。你可以根据项目需求选择启用其中一种或多种方式。
