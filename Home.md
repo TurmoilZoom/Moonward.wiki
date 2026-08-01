@@ -1,13 +1,3 @@
-<h1 align="center">Moonward</h1>
-
-<p align="center">
-  基于 <a href="https://github.com/Scighost/Starward">Starward</a> 的米哈游 PC 启动器<br/>
-  <a href="https://github.com/TurmoilZoom/Moonward/releases/latest">下载</a>
-</p>
-
-
----
-
 在上游 Starward 的基础上，主要做了这些功能：
 
 - **每日签到** — 米游社 / HoYoLAB 签到，支持自动签到；桌面快捷方式 / URL 协议 / 命令行启动游戏时，也会对该账号顺带签到
