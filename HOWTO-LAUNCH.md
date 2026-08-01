@@ -6,9 +6,6 @@ Moonward 可以为每个游戏保存多套「怎么启动」的配置：命令�
 在配置启动参数、生成快捷方式或编写 moonward:// 链接前，建议先阅读 URL 协议说明（注册方式、startgame / playtime 参数、game_biz 与 profile 等）：
 [URL 协议（中文）](https://github.com/TurmoilZoom/Moonward/blob/rebase/develop/docs/UrlProtocol.zh-CN.md)
 [URL Protocol (English)](https://github.com/TurmoilZoom/Moonward/blob/rebase/develop/docs/UrlProtocol.md)
-若 Wiki 与仓库文档同仓或同站，也可用相对路径：
-[URL 协议（中文）](vscode-webview://1qlthohgt0jtntajsb530q6j3f0f4un5947dm3tr3if4pfcevo3f/docs/UrlProtocol.zh-CN.md) 或 [docs/UrlProtocol.zh-CN.md](vscode-webview://1qlthohgt0jtntajsb530q6j3f0f4un5947dm3tr3if4pfcevo3f/docs/UrlProtocol.zh-CN.md)
-[URL Protocol (English)](vscode-webview://1qlthohgt0jtntajsb530q6j3f0f4un5947dm3tr3if4pfcevo3f/docs/UrlProtocol.md) 或 [docs/UrlProtocol.md](vscode-webview://1qlthohgt0jtntajsb530q6j3f0f4un5947dm3tr3if4pfcevo3f/docs/UrlProtocol.md)
 
 本文从零说明：**入口在哪、能配什么、如何生效、和快捷方式/URL 有何关系**。
 
