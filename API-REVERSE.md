@@ -196,6 +196,26 @@
 7. 测试普通网页流量
 8. （后续）处理米游社 SSL Pinning
 
+## 八、电脑软件抓包
+
+启动 mitmweb（端口建议用 8082）：Bashmitmweb -p 8082
+安装 mitmproxy 证书到 Windows「受信任的根证书颁发机构」（本地计算机）。
+系统代理或者tun都行。
+
+```xaml
+proxies:
+  - name: "mitmproxy"
+    type: http
+    server: 127.0.0.1
+    port: 8082
+
+prepend-rules:
+  - PROCESS-NAME,你的软件名.exe,mitmproxy
+  - PROCESS-NAME,另一个软件.exe,mitmproxy
+  - IP-CIDR,127.0.0.0/8,DIRECT
+  - IP-CIDR,198.18.0.0/16,DIRECT
+```
+
 ---
 
 **文档版本**：2026-08  
