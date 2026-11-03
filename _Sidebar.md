@@ -1,3 +1,4 @@
++ [游戏下载模式](GAME-DOWNLOAD)
 + [资源托管](RESOURCE-MANAGEMENT)
 + [视频解码](DECODE-VIDEO)
 + [锁和同步异步那些事](USE-LOCK)
